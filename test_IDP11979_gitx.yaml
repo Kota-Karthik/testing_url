@@ -1,0 +1,8 @@
+apiVersion: harness.io/v1
+kind: Component
+type: service
+identifier: test_IDP11979_gitx
+name: test_IDP11979_gitx
+owner: user:account/kota.karthik+14235@harness.io
+spec:
+  lifecycle: experimental
