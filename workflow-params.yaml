@@ -1,0 +1,7 @@
+- title: Inputs
+  required:
+    - name
+  properties:
+    name:
+      type: string
+      title: Name
